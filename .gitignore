@@ -24,7 +24,6 @@ silver/
 spark-ivy/
 .env
 HDA-intro.pdf
-README.md
 coursework_proposal.md
 hdocker-compose.yaml
 requirements.txt
