@@ -1,4 +1,6 @@
 data/
+warehouse/
+*.checkpoint
 __pycache__/
 *.pyc
 .venv/
