@@ -1,0 +1,11 @@
+data/
+__pycache__/
+*.pyc
+.venv/
+venv/
+data_output/raw/
+data_output/streaming/*.jsonl
+*.log
+__pycache__/
+.env
+connector-config.json
